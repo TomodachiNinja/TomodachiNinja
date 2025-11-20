@@ -107,9 +107,8 @@ I'm the **Founder & CEO of TradersDex** and **Leader of Team Zion**, passionate 
 ## 🚧 Currently Building
 
 - 📈 **TradersDex** - Next-gen trading platform
-- 👥 **Team Zion Projects** - Innovative team solutions
 - 🏆 **Hackathon Preparations** - Always ready for the next challenge
-- 🚀 **Fintech Innovations** - Revolutionary financial tools
+- 🚀 **Medtech Innovations** - Revolutionary medical tools
 - 🌐 **Community Building** - Growing the developer ecosystem
 
 ---
