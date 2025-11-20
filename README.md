@@ -46,19 +46,20 @@ I'm the **Founder & CEO of TradersDex** and **Leader of Team Zion**, passionate 
   <img src="https://img.shields.io/badge/-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━-020617?style=flat" />
 </p>
 
-## 🏆 Hackathon Victories
+## 🏆 Hackathon 
 
 <p align="center">
-  <img src="https://img.shields.io/badge/HackWithUP-🥇_Winner-FFD700?style=for-the-badge&labelColor=020617" />
-  <img src="https://img.shields.io/badge/GenIgnite-🥇_Winner-FFD700?style=for-the-badge&labelColor=020617" />
-  <img src="https://img.shields.io/badge/IIC_2.0-🥇_Winner-FFD700?style=for-the-badge&labelColor=020617" />
+  <img src="https://img.shields.io/badge/Hack With UP-🥇_" />
+  <img src="https://img.shields.io/badge/Zero day apocalypse-🥇_" />
+  <img src="https://img.shields.io/badge/GenIgnite-🥇" />
+  <img src="https://img.shields.io/badge/IIC_2.0-🥇" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/SIH-🥇_Winner-FFD700?style=for-the-badge&labelColor=020617" />
-  <img src="https://img.shields.io/badge/Buildathon-🥇_Winner-FFD700?style=for-the-badge&labelColor=020617" />
-  <img src="https://img.shields.io/badge/HackBeyond-🥇_Winner-FFD700?style=for-the-badge&labelColor=020617" />
-  <img src="https://img.shields.io/badge/HackFinity-🥇_Winner-FFD700?style=for-the-badge&labelColor=020617" />
+  <img src="https://img.shields.io/badge/SIH-🥇_" />
+  <img src="https://img.shields.io/badge/Buildathon-🥇_" />
+  <img src="https://img.shields.io/badge/HackBeyond-🥇_" />
+  <img src="https://img.shields.io/badge/HackFinity-🥇_" />
 </p>
 
 ---
