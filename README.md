@@ -1,6 +1,6 @@
 <!-- Typing Header -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Founder+%26+CEO+of+TradersDex;Team+Zion+Leader;Hackathon+Champion;Full-Stack+Developer;Building+Next-Gen+Solutions" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Founder+%26+CEO+of+TradersDex;Team+Zion+Leader;Hackathon+Champion;Building+Next-Gen+Solutions" alt="Typing SVG" />
 </p>
 
 <h1 align="center">👋 Hey, I'm <span style="color:#38BDF8;">TomodachiNinja</span></h1>
