@@ -46,7 +46,7 @@ I'm the **Founder & CEO of TradersDex** and **Leader of Team Zion**, passionate 
   <img src="https://img.shields.io/badge/-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━-020617?style=flat" />
 </p>
 
-## 🏆 Hackathon 
+## 🏆 Hackathons
 
 <p align="center">
   <img src="https://img.shields.io/badge/Hack With UP-🥇_" />
